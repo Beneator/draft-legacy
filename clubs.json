@@ -1,0 +1,47 @@
+{
+  "README": "Expandable world club database for Draft Legacy.",
+  "clubs": [
+    {
+      "name": "Real Madrid",
+      "country": "Spain",
+      "region": "Europe",
+      "league": "LaLiga",
+      "tier": 1
+    },
+    {
+      "name": "Real Zaragoza",
+      "country": "Spain",
+      "region": "Europe",
+      "league": "Segunda División",
+      "tier": 2
+    },
+    {
+      "name": "River Plate",
+      "country": "Argentina",
+      "region": "Americas",
+      "league": "Liga Profesional",
+      "tier": 1
+    },
+    {
+      "name": "Flamengo",
+      "country": "Brazil",
+      "region": "Americas",
+      "league": "Brasileirão",
+      "tier": 1
+    },
+    {
+      "name": "Al Ahly",
+      "country": "Egypt",
+      "region": "Africa",
+      "league": "Egyptian Premier League",
+      "tier": 1
+    },
+    {
+      "name": "Al Hilal",
+      "country": "Saudi Arabia",
+      "region": "Asia",
+      "league": "Saudi Pro League",
+      "tier": 1
+    }
+  ]
+}
